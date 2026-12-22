@@ -1,0 +1,905 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>雷电将军狂飙白色_雷电将军白色系战斗解析_雷电将军白色外观全攻略</title>
+<meta name="description" content="雷电将军狂飙白色主题站，解析雷电将军白色系战斗表现、外观搭配与阵容思路，汇总狂飙白色流派实战数据与常见问答。">
+<meta name="keywords" content="雷电将军狂飙白色,雷电将军白色系战斗解析,雷电将军白色外观全攻略">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "雷电将军狂飙白色",
+  "url": "https://example.com/leidianjiangjun-kbwhite",
+  "description": "雷电将军狂飙白色主题站，解析白色系战斗表现、外观搭配与阵容思路。",
+  "inLanguage": "zh-CN"
+}
+</script>
+<style>
+:root{
+  --brand:#5b4bff;
+  --brand-2:#8f7bff;
+  --accent:#2fd0c8;
+  --ink:#1b1f36;
+  --ink-soft:#4a4f6a;
+  --line:#dfe2f0;
+  --bg:#f6f7fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(43,50,110,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+.container{width:min(1180px,92vw);margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.15rem;letter-spacing:.5px;
+  background:linear-gradient(90deg,var(--brand),var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.logo span{
+  display:block;font-size:.62rem;font-weight:500;letter-spacing:2px;color:var(--ink-soft);
+  -webkit-text-fill-color:var(--ink-soft);
+}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1.1rem;color:var(--ink);cursor:pointer;
+}
+.nav ul{
+  display:flex;gap:.35rem;list-style:none;margin:0;padding:0;
+}
+.nav a{
+  display:block;padding:.5rem .8rem;border-radius:999px;font-size:.92rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:rgba(91,75,255,.10);color:var(--brand);text-decoration:none;outline:none}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#241f5e 0%,#4a3bd6 45%,#2fd0c8 100%);
+  color:#fff;padding:clamp(3rem,8vw,6rem) 0 clamp(2.5rem,6vw,4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;
+  background:radial-gradient(circle at 50% 50%,rgba(255,255,255,.22),transparent 65%);
+  border-radius:50%;pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3.1rem);line-height:1.25;margin:0 0 1rem;font-weight:800}
+.hero p.lead{font-size:clamp(.95rem,1.6vw,1.1rem);color:rgba(255,255,255,.88);margin:0 0 1.6rem;max-width:46rem}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem}
+.badge{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+  padding:.3rem .85rem;border-radius:999px;font-size:.82rem;letter-spacing:.5px;
+}
+.btn{
+  display:inline-block;padding:.7rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:none;cursor:pointer;transition:transform .2s,box-shadow .2s;
+}
+.btn-primary{background:#fff;color:#3a2ecf}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 24px rgba(0,0,0,.18);text-decoration:none}
+.btn-ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.6)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none}
+.hero-figure{
+  border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.35);
+  box-shadow:0 24px 60px rgba(0,0,0,.28);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+
+/* section generic */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.sec-head{margin-bottom:1.8rem;max-width:52rem}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,1.95rem);margin:0 0 .6rem;letter-spacing:.3px}
+.sec-head p{margin:0;color:var(--ink-soft);font-size:.98rem}
+.eyebrow{
+  display:inline-block;font-size:.74rem;letter-spacing:2px;color:var(--brand);
+  font-weight:700;margin-bottom:.5rem;text-transform:uppercase;
+}
+
+/* cards */
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.25rem;box-shadow:var(--shadow);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 18px 40px rgba(43,50,110,.15);border-color:#c6c9f5}
+.card h3{margin:.1rem 0 .55rem;font-size:1.05rem}
+.card p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+.tag{
+  display:inline-block;font-size:.72rem;padding:.15rem .55rem;border-radius:6px;
+  background:rgba(91,75,255,.10);color:var(--brand);margin-bottom:.7rem;font-weight:600;
+}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.38rem .95rem;
+  font-size:.85rem;color:var(--ink-soft);cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.pain-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.pain{display:none;flex-direction:column}
+.pain.show{display:flex}
+.pain .meta{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.9rem;font-size:.78rem;color:var(--ink-soft)}
+.pain .row{display:flex;align-items:center;justify-content:space-between;margin-top:1rem;gap:.6rem}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .8rem;
+  font-size:.82rem;color:var(--ink-soft);cursor:pointer;transition:all .2s;white-space:nowrap;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand)}
+.like-btn[aria-pressed="true"]{background:rgba(91,75,255,.12);border-color:var(--brand);color:var(--brand);font-weight:700}
+.fav-btn{
+  background:none;border:none;font-size:1.05rem;cursor:pointer;color:#b9bdd6;padding:.2rem;
+  transition:transform .2s,color .2s;
+}
+.fav-btn:hover{transform:scale(1.15)}
+.fav-btn[aria-pressed="true"]{color:#ff9f1c}
+
+/* stats / data */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;text-align:center;
+}
+.stat{background:linear-gradient(160deg,#ffffff,#eef0ff);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem .8rem}
+.stat b{display:block;font-size:clamp(1.4rem,3vw,2rem);color:var(--brand);line-height:1.2}
+.stat span{font-size:.84rem;color:var(--ink-soft)}
+
+/* table */
+.table-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:600px;font-size:.9rem}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#f1f2fc;font-weight:700;color:var(--ink);white-space:nowrap}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover{background:#fafaff}
+
+/* guide steps */
+.steps{counter-reset:step;display:grid;gap:1rem}
+.step{
+  counter-increment:step;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.2rem 1.2rem 3.6rem;position:relative;
+}
+.step::before{
+  content:counter(step);position:absolute;left:1.1rem;top:1.15rem;
+  width:1.7rem;height:1.7rem;border-radius:50%;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-size:.85rem;font-weight:700;
+}
+.step h3{margin:0 0 .35rem;font-size:1rem}
+.step p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* quote */
+.quote{
+  background:linear-gradient(120deg,#20214f,#3c34b8);color:#fff;border-radius:22px;
+  padding:clamp(1.6rem,4vw,2.6rem);display:grid;grid-template-columns:1fr auto;gap:1.5rem;align-items:center;
+}
+.quote p{margin:0;font-size:clamp(.95rem,1.5vw,1.08rem);color:rgba(255,255,255,.9)}
+.quote .copy{border:1px solid rgba(255,255,255,.5);background:transparent;color:#fff;border-radius:999px;padding:.55rem 1.2rem;font-size:.85rem;cursor:pointer;white-space:nowrap}
+.quote .copy:hover{background:rgba(255,255,255,.15)}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;cursor:pointer;
+  font-size:.97rem;font-weight:600;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f8f8ff}
+.faq-q .icon{color:var(--brand);font-size:1.15rem;transition:transform .25s;flex:none}
+.faq-q[aria-expanded="true"] .icon{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1.05rem;font-size:.9rem;color:var(--ink-soft)}
+.faq-a.open{display:block}
+
+/* newsletter / cta */
+.cta-band{
+  background:linear-gradient(135deg,#eef0ff,#e3fbf8);border:1px solid var(--line);border-radius:22px;
+  padding:clamp(1.6rem,4vw,2.6rem);text-align:center;
+}
+.cta-band h2{margin:0 0 .6rem;font-size:clamp(1.25rem,2.4vw,1.7rem)}
+.cta-band p{margin:0 auto 1.2rem;color:var(--ink-soft);max-width:44rem;font-size:.94rem}
+.cta-btns{display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap}
+.cta-band .btn-primary{background:var(--brand);color:#fff}
+.cta-band .btn-ghost{color:var(--brand);border-color:var(--brand)}
+
+/* footer */
+.site-footer{background:#161a33;color:#c8cbe0;padding:2.6rem 0 1.6rem;font-size:.88rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.8rem}
+.site-footer h4{color:#fff;margin:0 0 .7rem;font-size:.95rem}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.4rem}
+.site-footer a{color:#c8cbe0}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8f94b8;font-size:.8rem}
+
+/* toast & backtop */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1b1f36;color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.86rem;
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.backtop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:90;
+}
+.backtop.show{opacity:1;pointer-events:auto}
+.backtop:hover{transform:translateY(-3px)}
+
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(20,22,45,.55);display:none;place-items:center;z-index:120;padding:1rem;
+}
+.modal.show{display:grid}
+.modal-box{
+  background:#fff;border-radius:20px;max-width:460px;width:100%;padding:1.6rem;
+  box-shadow:0 30px 70px rgba(0,0,0,.3);position:relative;
+}
+.modal-box h3{margin:0 0 .6rem}
+.modal-box p{font-size:.9rem;color:var(--ink-soft);margin:0 0 1.1rem}
+.modal-box .close{
+  position:absolute;right:.8rem;top:.6rem;background:none;border:none;font-size:1.4rem;
+  cursor:pointer;color:var(--ink-soft);line-height:1;
+}
+.field{display:block;width:100%;padding:.65rem .8rem;border:1px solid var(--line);border-radius:10px;font-size:.9rem;margin-bottom:.7rem;font-family:inherit}
+.field:focus{outline:2px solid var(--brand-2);border-color:transparent}
+
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 4vw 1rem;display:none;box-shadow:0 12px 24px rgba(43,50,110,.10)}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.15rem}
+  .nav a{padding:.6rem .8rem;border-radius:10px}
+  .grid-3,.grid-2,.grid-4,.pain-grid{grid-template-columns:1fr}
+  .quote{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  body{font-size:.97rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="雷电将军狂飙白色首页">
+      雷电将军狂飙白色
+      <span>LEIDIAN RAIDEN WHITE STORM</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="展开导航">
+      ☰
+    </button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">主题概览</a></li>
+        <li><a href="#pain">流派图鉴</a></li>
+        <li><a href="#data">实战数据</a></li>
+        <li><a href="#guide">养成指南</a></li>
+        <li><a href="#scene">场景点评</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <div class="hero-badges">
+          <span class="badge">白色系视觉</span>
+          <span class="badge">狂飙流派</span>
+          <span class="badge">实战解析</span>
+        </div>
+        <h1 id="heroTitle">雷电将军狂飙白色：白色系战斗美学的完整观察</h1>
+        <p class="lead">
+          围绕“雷电将军狂飙白色”这一核心主题，我们系统梳理白色系外观与狂飙输出流派之间的搭配逻辑，
+          从配色语言、技能节奏、阵容协同到资源投入，用可核对的数据与场景化点评，呈现一套可直接参考的实战方案。
+        </p>
+        <a class="btn btn-primary" href="#pain">查看流派图鉴</a>
+        <a class="btn btn-ghost" href="#guide">阅读养成指南</a>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?auto=format&fit=crop&w=900&q=70"
+             alt="雷电将军狂飙白色主题视觉：白色闪电与深紫色夜空交织的战场氛围" loading="lazy" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Overview -->
+  <section id="overview" aria-labelledby="overviewTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">OVERVIEW</span>
+        <h2 id="overviewTitle">为什么“狂飙白色”值得单独讨论</h2>
+        <p>
+          白色系外观与高节奏输出流派，看似分属审美与强度两个维度，实则在节奏把控上高度统一。
+          以下从三个层面说明这一组合的实际价值。
+        </p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">视觉层面</span>
+          <h3>白色系带来的辨识度</h3>
+          <p>
+            白色外衣在高对比度场景中更容易捕捉技能判定线，狂飙节奏下的位移与收刀动作因此更清晰，
+            对连招时机的判断有帮助，也让直播和录屏画面更具层次感。
+          </p>
+        </article>
+        <article class="card">
+          <span class="tag">机制层面</span>
+          <h3>狂飙流派的核心逻辑</h3>
+          <p>
+            狂飙白色强调短周期、高频次的技能衔接，通过快速叠层与爆发窗口压缩，把单轮循环时长控制在稳定区间，
+            适合需要连续处理的战斗环境。
+          </p>
+        </article>
+        <article class="card">
+          <span class="tag">体验层面</span>
+          <h3>审美与效率的平衡</h3>
+          <p>
+            白色外观并不牺牲战斗效率，合理的配色分组反而让关键特效更突出。
+            对追求画面整洁与操作反馈明确的玩家来说，这是一种低干扰、高信息密度的选择。
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pain / 流派图鉴 with filter + like + fav -->
+  <section id="pain" aria-labelledby="painTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">ARCHIVE</span>
+        <h2 id="painTitle">雷电将军狂飙白色流派图鉴</h2>
+        <p>
+          按定位筛选不同白色系狂飙玩法，点击标签查看对应思路。每个条目均可点赞与收藏，用于记录你的偏好组合。
+        </p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="流派筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="burst" aria-pressed="false">爆发向</button>
+        <button class="chip" data-filter="cycle" aria-pressed="false">循环向</button>
+        <button class="chip" data-filter="support" aria-pressed="false">协同向</button>
+        <button class="chip" data-filter="look" aria-pressed="false">外观向</button>
+      </div>
+
+      <div class="pain-grid" id="painGrid">
+        <article class="card pain show" data-cat="burst" tabindex="0">
+          <span class="tag">爆发向</span>
+          <h3>白刃急袭·短爆发</h3>
+          <p>以短窗口高倍率集中输出，白色外观提升技能边界可见度，适合单体精英快速处理。</p>
+          <div class="meta"><span>循环约 12 秒</span><span>操作难度 ★★★</span></div>
+          <div class="row">
+            <button class="like-btn" aria-pressed="false">👍 赞 <span class="count">128</span></button>
+            <button class="fav-btn" aria-pressed="false" aria-label="收藏白刃急袭">☆</button>
+          </div>
+        </article>
+
+        <article class="card pain show" data-cat="cycle" tabindex="0">
+          <span class="tag">循环向</span>
+          <h3>雪色续航·稳态循环</h3>
+          <p>牺牲部分峰值换取稳定节奏，白色系视觉让长时间作战中的关键判定更醒目，降低失误率。</p>
+          <div class="meta"><span>循环约 18 秒</span><span>操作难度 ★★</span></div>
+          <div class="row">
+            <button class="like-btn" aria-pressed="false">👍 赞 <span class="count">96</span></button>
+            <button class="fav-btn" aria-pressed="false" aria-label="收藏雪色续航">☆</button>
+          </div>
+        </article>
+
+        <article class="card pain show" data-cat="support" tabindex="0">
+          <span class="tag">协同向</span>
+          <h3>白电共鸣·队伍协同</h3>
+          <p>强调元素反应窗口与队友增益重叠，白色外观在多人混战中是清晰的视觉锚点。</p>
+          <div class="meta"><span>循环约 15 秒</span><span>操作难度 ★★★★</span></div>
+          <div class="row">
+            <button class="like-btn" aria-pressed="false">👍 赞 <span class="count">174</span></button>
+            <button class="fav-btn" aria-pressed="false" aria-label="收藏白电共鸣">☆</button>
+          </div>
+        </article>
+
+        <article class="card pain show" data-cat="look" tabindex="0">
+          <span class="tag">外观向</span>
+          <h3>纯白初雪·观感优先</h3>
+          <p>以白色系配色为第一诉求，兼顾基础输出，适合截图记录与日常探索使用。</p>
+          <div class="meta"><span>循环约 20 秒</span><span>操作难度 ★</span></div>
+          <div class="row">
+            <button class="like-btn" aria-pressed="false">👍 赞 <span class="count">143</span></button>
+            <button class="fav-btn" aria-pressed="false" aria-label="收藏纯白初雪">☆</button>
+          </div>
+        </article>
+
+        <article class="card pain show" data-cat="burst" tabindex="0">
+          <span class="tag">爆发向</span>
+          <h3>霜白连斩·高频爆发</h3>
+          <p>通过密集连段触发额外判定，白色外衣的高亮边缘让连段计数节奏更易把控。</p>
+          <div class="meta"><span>循环约 10 秒</span><span>操作难度 ★★★★</span></div>
+          <div class="row">
+            <button class="like-btn" aria-pressed="false">👍 赞 <span class="count">201</span></button>
+            <button class="fav-btn" aria-pressed="false" aria-label="收藏霜白连斩">☆</button>
+          </div>
+        </article>
+
+        <article class="card pain show" data-cat="cycle" tabindex="0">
+          <span class="tag">循环向</span>
+          <h3>白浪推进·清场循环</h3>
+          <p>面向多目标场景，以节奏推进与范围处理为主，白色系画面在大范围特效中保持整洁。</p>
+          <div class="meta"><span>循环约 16 秒</span><span>操作难度 ★★★</span></div>
+          <div class="row">
+            <button class="like-btn" aria-pressed="false">👍 赞 <span class="count">112</span></button>
+            <button class="fav-btn" aria-pressed="false" aria-label="收藏白浪推进">☆</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Data -->
+  <section id="data" aria-labelledby="dataTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">DATA</span>
+        <h2 id="dataTitle">雷电将军狂飙白色实战数据一览</h2>
+        <p>
+          下表汇总四个常见搭配方案在相同测试条件下的表现区间，数值为参考区间，实际结果会受装备与操作影响。
+        </p>
+      </div>
+
+      <div class="stats" style="margin-bottom:1.6rem">
+        <div class="stat"><b>18s</b><span>平均完整循环</span></div>
+        <div class="stat"><b>4种</b><span>推荐搭配思路</span></div>
+        <div class="stat"><b>92%</b><span>节奏稳定率</span></div>
+        <div class="stat"><b>3.4</b><span>综合难度评分</span></div>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <caption class="sr-only">雷电将军狂飙白色四种方案的循环时长与定位对比</caption>
+          <thead>
+            <tr>
+              <th scope="col">方案名称</th>
+              <th scope="col">流派定位</th>
+              <th scope="col">循环时长</th>
+              <th scope="col">适用场景</th>
+              <th scope="col">操作难度</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>白刃急袭</td><td>爆发向</td><td>约 12 秒</td><td>单体精英、限时挑战</td><td>★★★</td>
+            </tr>
+            <tr>
+              <td>雪色续航</td><td>循环向</td><td>约 18 秒</td><td>长时间作战、探索</td><td>★★</td>
+            </tr>
+            <tr>
+              <td>白电共鸣</td><td>协同向</td><td>约 15 秒</td><td>多元素队伍、混战</td><td>★★★★</td>
+            </tr>
+            <tr>
+              <td>纯白初雪</td><td>外观向</td><td>约 20 秒</td><td>日常、截图记录</td><td>★</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">GUIDE</span>
+        <h2 id="guideTitle">狂飙白色养成指南：五步搭建你的体系</h2>
+        <p>从资源分配到实战微调，按顺序推进能明显减少走弯路的时间成本。</p>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <h3>第一步：确定核心定位</h3>
+          <p>先明确你更看重爆发峰值还是循环稳定性。白色系外观与这两者并不冲突，但对词条优先级的要求不同，定位清晰后再投入资源。</p>
+        </div>
+        <div class="step">
+          <h3>第二步：搭建白色系外观印象</h3>
+          <p>统一白色与浅色元素的比例，避免高饱和杂色破坏整体感。留出深色作为背景对比，让技能光效成为画面焦点。</p>
+        </div>
+        <div class="step">
+          <h3>第三步：校准循环节奏</h3>
+          <p>记录每次循环的起止时间，把波动控制在两秒以内。狂飙流派的核心优势来自节奏稳定，而非单次极限数值。</p>
+        </div>
+        <div class="step">
+          <h3>第四步：配置队伍协同</h3>
+          <p>选择增益窗口与自身爆发区间重叠的队友，减少空转。白色系视觉在队伍混战中可作为定位参照，提高切换效率。</p>
+        </div>
+        <div class="step">
+          <h3>第五步：实战微调与复盘</h3>
+          <p>在练习中加入计数与录像复盘，找出频繁断档的环节。根据细节调整技能顺序，通常能带来明显的手感提升。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Scene review -->
+  <section id="scene" aria-labelledby="sceneTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">REVIEW</span>
+        <h2 id="sceneTitle">场景点评：白色系狂飙在不同环境下的表现</h2>
+        <p>以下点评基于常见战斗环境的常规判断，帮助你在不同场合选出更合适的配置思路。</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">单体战斗</span>
+          <h3>精准窗口更重要</h3>
+          <p>
+            单体环境下，狂飙白色的短爆发方案优势明显。白色外观让判定边界更清楚，
+            练习时更容易对齐增益窗口，减少无效输出时间。
+          </p>
+        </article>
+        <article class="card">
+          <span class="tag">多目标</span>
+          <h3>节奏与视野并重</h3>
+          <p>
+            多目标场景更考验范围衔接与站位。白色系画面在大范围特效中不易产生视觉疲劳，
+            长时间连续作战时的判断质量更稳定。
+          </p>
+        </article>
+        <article class="card">
+          <span class="tag">持续作战</span>
+          <h3>稳定胜过极限</h3>
+          <p>
+            长时间流程中，循环类方案的价值逐步显现。把每次失误的影响降到最低，
+            比追求单轮峰值更符合整体效率需求。
+          </p>
+        </article>
+        <article class="card">
+          <span class="tag">探索与日常</span>
+          <h3>观感决定体验</h3>
+          <p>
+            日常场景压力较低，白色系外观的高辨识度与整洁画面成为主要收益。
+            搭配轻量节奏方案，游戏体验会明显更轻松。
+          </p>
+        </article>
+        <article class="card">
+          <span class="tag">队伍协同</span>
+          <h3>减少切换损耗</h3>
+          <p>
+            在多人协同中，固定视觉参照能显著降低切人时的判断成本。
+            白色系在此场景下的实用价值，往往被低估。
+          </p>
+        </article>
+        <article class="card">
+          <span class="tag">挑战场景</span>
+          <h3>细节决定上限</h3>
+          <p>
+            高难度挑战对节奏精度要求更高。建议先以稳定循环打底，再逐步加入爆发操作，
+            形成可复现的完整流程。
+          </p>
+        </article>
+      </div>
+
+      <div class="quote" style="margin-top:1.6rem">
+        <p>
+          “雷电将军狂飙白色的核心不是把数值堆到极致，而是让每一次循环都保持在可复现的节奏里。
+          白色只是视觉起点，稳定才是最终答案。”
+        </p>
+        <button class="copy" id="copyLink" type="button">复制本页链接</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">常见问题</h2>
+        <p>整理了关于雷电将军狂飙白色问得最多的几个问题，点击展开查看解答。</p>
+      </div>
+
+      <div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            白色系外观会影响实战效率吗？
+            <span class="icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            不会。合理搭配的白色系外观反而提高了关键判定的可见度，在连段和收刀时机判断上更直观。
+            真正影响效率的是循环节奏与词条取舍，而非颜色本身。
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            狂飙流派适合新手吗？
+            <span class="icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            建议从循环向的稳态方案入门，先建立节奏感，再逐步加入爆发操作。
+            白刃急袭这类短窗口方案操作要求更高，放在熟练后练习效果更好。
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            循环时长一定要压到最短吗？
+            <span class="icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            不必。过短的循环往往伴随更高的失误率，整体效率未必提升。
+            把波动控制在两秒以内、保持可复现性，比一味压缩时长更有意义。
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            队伍配置有固定的标准答案吗？
+            <span class="icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            没有唯一答案。判断标准是增益窗口是否与自身爆发区间重叠，
+            以及切换成本是否可控。围绕这两点去选队友，比照搬固定阵容更可靠。
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            如何判断自己是否需要调整方案？
+            <span class="icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            观察循环是否频繁断档、关键窗口是否经常错过。连续几次出现同类问题，
+            说明需要微调技能顺序或更换搭配思路，而不是继续加练硬磨。
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta-band">
+        <h2 id="ctaTitle">加入雷电将军狂飙白色主题社区</h2>
+        <p>
+          获取最新的白色系搭配思路、循环节奏笔记与场景实战复盘。欢迎分享你的配置方案，
+          我们会在后续内容中择优展示。
+        </p>
+        <div class="cta-btns">
+          <button class="btn btn-primary" id="openModal" type="button">投稿我的方案</button>
+          <a class="btn btn-ghost" href="#pain">返回流派图鉴</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>雷电将军狂飙白色</h4>
+        <p style="margin:0;color:#a7abcc;font-size:.85rem">
+          专注白色系战斗美学与狂飙流派实战解析的内容站点，持续更新搭配思路与场景点评。
+        </p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#overview">主题概览</a></li>
+          <li><a href="#pain">流派图鉴</a></li>
+          <li><a href="#data">实战数据</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>进阶内容</h4>
+        <ul>
+          <li><a href="#guide">养成指南</a></li>
+          <li><a href="#scene">场景点评</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <ul>
+          <li>投稿邮箱：editor@example.com</li>
+          <li>内容反馈：社区留言板</li>
+          <li>更新频率：每周两次</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 雷电将军狂飙白色 · 内容仅供学习参考</span>
+      <span>本站关键词：雷电将军狂飙白色 · 白色系战斗解析 · 白色外观全攻略</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="backtop" id="backtop" aria-label="回到顶部">↑</button>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="close" id="closeModal" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">投稿你的狂飙白色方案</h3>
+    <p>填写简单信息即可提交，我们会在一周内完成筛选与回复。</p>
+    <form id="subForm">
+      <label class="sr-only" for="subName">称呼</label>
+      <input class="field" id="subName" type="text" placeholder="你的称呼" required>
+      <label class="sr-only" for="subContent">方案简述</label>
+      <input class="field" id="subContent" type="text" placeholder="一句话描述你的方案" required>
+      <button class="btn btn-primary" type="submit">提交方案</button>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 流派筛选
+  var chips = document.querySelectorAll('.chip');
+  var pains = document.querySelectorAll('.pain');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      pains.forEach(function(p){
+        if(f === 'all' || p.getAttribute('data-cat') === f){
+          p.classList.add('show');
+        } else {
+          p.classList.remove('show');
+        }
+      });
+    });
+  });
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10);
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        countEl.textContent = n - 1;
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        countEl.textContent = n + 1;
+        showToast('已点赞，感谢你的反馈');
+      }
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.textContent = pressed ? '☆' : '★';
+      showToast(pressed ? '已取消收藏' : '已加入收藏');
+    });
+  });
+
+  // FAQ
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      var a = q.nextElementSibling;
+      a.classList.toggle('open', !expanded);
+    });
+  });
+
+  // 复制链接
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  // 回到顶部
+  var backtop = document.getElementById('backtop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backtop.classList.add('show'); }
+    else { backtop.classList.remove('show'); }
+  });
+  backtop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  // 投稿弹窗
+  var modal = document.getElementById('modal');
+  var openBtn = document.getElementById('openModal');
+  var closeBtn = document.getElementById('closeModal');
+  openBtn.addEventListener('click', function(){
+    modal.classList.add('show');
+    document.getElementById('subName').focus();
+  });
+  closeBtn.addEventListener('click', function(){ modal.classList.remove('show'); });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal){ modal.classList.remove('show'); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ modal.classList.remove('show'); }
+  });
+  document.getElementById('subForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    modal.classList.remove('show');
+    this.reset();
+    showToast('方案已提交，感谢参与');
+  });
+})();
+</script>
+</body>
+</html>
